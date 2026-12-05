@@ -1,0 +1,52 @@
+[
+    {
+        "name": "Charlie Kirk",
+        "score": 1500,
+        "distance": 1200
+    },
+    {
+        "name": "Diddy",
+        "score": 1493,
+        "distance": 1304
+    },
+    {
+        "name": "Hitler",
+        "score": 1488,
+        "distance": 1400
+    },
+    {
+        "name": "Netanyahu",
+        "score": 1153,
+        "distance": 1029
+    },
+    {
+        "name": "Epstein",
+        "score": 1039,
+        "distance": 940
+    },
+    {
+        "name": "Trump",
+        "score": 865,
+        "distance": 791
+    },
+    {
+        "name": "George Floyd",
+        "score": 667,
+        "distance": 600
+    },
+    {
+        "name": "BeK",
+        "score": 600,
+        "distance": 584
+    },
+    {
+        "name": "Putin",
+        "score": 336,
+        "distance": 317
+    },
+    {
+        "name": "Putin",
+        "score": 324,
+        "distance": 305
+    }
+]
